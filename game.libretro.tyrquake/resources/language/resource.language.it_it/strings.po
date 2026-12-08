@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.tyrquake\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-07 11:07+0000\n"
+"PO-Revision-Date: 2026-12-08 12:39+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-tyrquake/it_it/>\n"
 "Language: it_it\n"
@@ -27,7 +27,7 @@ msgstr "Tyr-Quake è una derivazione del codice sorgente di Quake rilasciata da 
 
 msgctxt "#30001"
 msgid "Internal resolution (restart)"
-msgstr "Risoluzione interna (richiede riavvio)"
+msgstr "Risoluzione interna (riavvio richiesto)"
 
 msgctxt "#30002"
 msgid "Framerate (restart)"
