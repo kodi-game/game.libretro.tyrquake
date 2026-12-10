@@ -1,1 +1,1 @@
-tyrquake https://github.com/libretro/tyrquake/archive/67db338ff4d27fdbcead61d4e54938d758ae62cb.tar.gz
+tyrquake https://github.com/libretro/tyrquake/archive/956701d7ddddeb57f3ace660482c053c78c07418.tar.gz

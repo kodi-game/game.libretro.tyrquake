@@ -6,7 +6,7 @@ Tyr-Quake is a branch of the Quake source code released by id Software. It is in
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
