@@ -28,6 +28,7 @@
 			<screenshot>resources/screenshot-02.jpg</screenshot>
 			<screenshot>resources/screenshot-03.jpg</screenshot>
 		</assets>
+		<summary lang="ca_ES">Quake (TyrQuake)</summary>
 		<summary lang="cs_CZ">Quake (TyrQuake)</summary>
 		<summary lang="da_DK">Quake (TyrQuake)</summary>
 		<summary lang="en_GB">Quake (TyrQuake)</summary>
@@ -37,6 +38,7 @@
 		<summary lang="ru_RU">Quake (TyrQuake)</summary>
 		<summary lang="sv_SE">Quake (TyrQuake)</summary>
 		<summary lang="zh_CN">雷神之锤（TyrQuake）</summary>
+		<description lang="ca_ES">Tyr-Quake és una branca del codi font de Quake publicat per id Software. Pretén donar suport a Quake i Quakeworld alhora que corregeix petits errors que han aparegut al llarg dels anys.</description>
 		<description lang="cs_CZ">Tyr-Quake je větev zdrojového kódu Quake vydaného společností id Software. Je určena pro podporu Quake a QuakeWorld a zároveň opravuje drobné chyby, které se v průběhu let objevily.</description>
 		<description lang="da_DK">Tyr-Quake er et branch af Quake-kildekoden udgivet af id Software. Det er beregnet til at understøtte Quake og Quakeworld og rette små fejl, der er dukket op gennem årene.</description>
 		<description lang="de_DE">Tyr-Quake ist ein Ableger des Quake-Quellcodes, der von id Software veröffentlicht wurde. Er ist dafür vorgesehen, Quake und Quakeworld zu unterstützen und gleichzeitig kleine Fehler zu beheben, die im Laufe der Jahre aufgetreten sind.</description>
